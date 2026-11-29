@@ -174,6 +174,10 @@ button, input, textarea { font: inherit; }
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }.service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-section { gap: 50px; }.worldwide-section { gap: 38px; padding: 30px; }
 }
+@media (max-width: 1100px) {
+  .portrait-caption { bottom: 50px; }
+  .location-pill { right: 0; }
+}
 @media (max-width: 680px) {
   html { scroll-padding-top: 76px; }.section-wrap { width: min(100% - 40px, 520px); }
   .site-header { width: calc(100% - 40px); min-height: 72px; }.main-nav { display: none; }.header-cta { margin-left: auto; }
